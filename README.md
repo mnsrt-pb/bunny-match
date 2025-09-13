@@ -1,4 +1,5 @@
 # Bunny☆Match
+[Play Now](https://mnsrt-pb.github.io/bunny-match/)
 
 A delightful memory card game featuring adorable bunny emotes with various expressions. Test your memory by matching pairs of bunnies showing the same emotion - from happy and sad to love-struck and sleepy expressions.
 
